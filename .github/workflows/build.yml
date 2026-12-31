@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - run: unzip -o CatPet-AndroidV4.zip && bash build.sh
+      - run: unzip -o CatPet-AndroidV5.zip && bash build.sh
       - uses: actions/upload-artifact@v6
         with:
           name: CatPet
